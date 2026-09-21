@@ -1,10 +1,10 @@
-# Reaction Time Tester
+#Reaction Time Tester
 
 Mini proyecto hecho con HTML, CSS y JavaScript para medir el tiempo de reacción.
 
 Proyecto del reto **Día 2/60 programando**.
 
-## Funciones
+##Funciones
 
 - Tiempo de espera aleatorio
 - Mide reacción en milisegundos
@@ -13,12 +13,12 @@ Proyecto del reto **Día 2/60 programando**.
 - Calcula promedio
 - Guarda datos con localStorage
 
-## Tecnologías
+##Tecnologías
 
 - HTML
 - CSS
 - JavaScript
 
-## Uso
+##Uso
 
 Abrí `index.html` en el navegador y tocá **EMPEZAR**.
