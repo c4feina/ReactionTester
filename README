@@ -1,24 +1,16 @@
-# Reaction Time Tester
+# Reaction Tester
 
-Mini proyecto hecho con HTML, CSS y JavaScript para medir el tiempo de reacción.
+Mini proyecto del día 2 de mi reto de 60 días programando. Sirve para medir el tiempo de reacción haciendo clic cuando aparece la señal.
 
-Proyecto del reto **Día 2/60 programando**.
-
-## Funciones
-
-- Tiempo de espera aleatorio
-- Mide reacción en milisegundos
-- Detecta clicks anticipados
-- Guarda mejor tiempo
-- Calcula promedio
-- Guarda datos con localStorage
-
-## Tecnologías
-
-- HTML
-- CSS
-- JavaScript
+- Espera aleatoria de 2 a 5 segundos.
+- Detecta clics anticipados.
+- Registra el último tiempo, el mejor, el promedio y los intentos válidos.
+- Guarda los resultados con localStorage.
 
 ## Uso
 
-Abrí `index.html` en el navegador y tocá **EMPEZAR**.
+Abrí `index.html` en el navegador y tocá **Empezar**. Esperá la señal y hacé clic en el recuadro.
+
+Está hecho con HTML, CSS y JavaScript puro, sin dependencias.
+
+<!-- Agregar captura acá. -->
